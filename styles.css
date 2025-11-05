@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f9f4;
+  padding: 40px;
+  margin: 0;
+}
+h2 {
+  text-align: center;
+  color: #333;
+}
+form {
+  max-width: 850px;
+  margin: auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Fieldset Styles */
+fieldset {
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+legend {
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+/* Label & Input Styles */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+} 
+input, select, textarea, button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border:1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+
+}
+input[readonly] {
+    background-color: #f0f0f0;
+    color: #555;
+}
+input[disabled] {
+  background-color: #e0e0e0;
+  color: #888;
+}
+input[disabled] {
+  background-color: #e0e0e0;
+  color: #888;
+}
+
+/* Buttons */
+.buttons {
+  text-align: center;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Radio and Checkbox */
+input[type="radio"], input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+
+/* Multiple Select */
+select[multiple] {
+  height: 100px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    padding: 20px;
+  }
+}

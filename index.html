@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form – HTML Forms & Accessibility</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <form action="#" method="post" autocomplete="on" enctype="multipart/form-data" novalidate name=" completeForm">
+          <h2>Complete html form Elements & attributes</h2> 
+          <!--=============Personal Information===================--> 
+          <fieldset>
+            <legend>Personal Information</legend>
+            <!--Text input with placeholder required-->
+            <label for="firstName">Full Name:</label>
+            <input type="text" id="fName" name="fullName" placeholder="Enter your full name" required size="25" maxlength="20" autofocus>
+            <!--readonly attribute-->
+            <label for="lName">Last Name:</label>
+            <input type="text" id="lName" name="lastName" placeholder="BIBI" required size="25" maxlength="20" readonly>
+            <!--Disable attribute-->
+            <label for="country-disabled">Country:</label>
+            <input type="text" id="country-disabled" value="Pakistan" disabled>
+            <!--Email input-->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <!--password input-->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="6-12 characters" minlength="6" maxlength="12" required>
+            <!--pattern attribute-->
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+            <!--Num input with max, min, step attributes-->
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="18" max="60" step="1" placeholder="18-60 years" required>
+            <!--date,time, week..-->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+
+            <label for="month">Month:</label>
+            <input type="month" id="month" name="month">
+
+            <label for="week">Week:</label>
+            <input type="week" id="week" name="week">
+         </fieldset>
+
+           <!--=============Account Preferences===================-->
+           <fieldset>
+               <legend>Account Preferences</legend>
+               <!--radio buttons-->
+               <label> Gender: </label>
+                <input type="radio" id="male" name="gender" value="male" checked> Male
+      <input type="radio" id="female" name="gender" value="female"> Female
+      <input type="radio" id="other" name="gender" value="other"> Other
+
+                <!--checkbox-->
+                <label>Hobbies</label>
+                <input type="checkbox" id="reading" name="hobby" value="reading"> Reading
+                <input type="checkbox" id="Travel" name="hobby" value="Travel"> Travel
+                <input type="checkbox" id="Music" name="hobby" value="Music"> Music
+                <!--checkbox with multiple-->
+                 <label for="country">Select Country:</label>
+                <select id="country" name="country" required>
+                 <option value="">--Select Country--</option>
+                <option value="pakistan" selected>Pakistan</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">Canada</option>
+                </select>
+                <!---Multiple Select-->
+                <label for ="skills"> Select Skills:</label>
+                <select id="skills" name="skills" multiple size="4">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="js">JavaScript</option>
+                <option value="php">PHP</option> 
+                </select>
+                <!--Details-->
+                <label for="browser">Choose Browser:</label>
+                <input list="browsers" id="browser" name="browser">
+                <datalist id="browsers">
+                    <option value="Chrome">
+                    <option value="Firefox">
+                    <option value="Safari">
+                    <option value="Edge">
+                </datalist>
+                <!--range input-->
+                <label for="range"> Experience(1-10 years): </label>
+                <input type="range" id="range" name="experience" min="1" max="10" step="1" value="5">
+                <!--color input-->
+                <label for="color">Choose Your favorite color:</label>
+                <input type="color" id="color" name="color" value="#ff0000"> 
+           </fieldset>
+              <!--=============File Upload & Textarea===================-->
+              <fieldset>
+                <legend> File Upload and hidden </legend>
+                <!--File Upload-->
+                <label for="file">Upload File:</label>
+                <input type="file" id="file" name="file" accept=".doc,.docx,.pdf" required>
+                <!--Textarea-->
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here..." required></textarea>
+                <!--Hidden Input-->
+                <input type="hidden" id="userId" name="userId" value="12345">
+              </fieldset>
+              <!--=============Feedback ===================-->
+              <fieldset>
+                <legend>Feedback & Misc Inputs </legend>
+                <!--URL-->
+                <label for="Website">Your Website</label>
+                <input type="website" id="website" name="website" placeholder="https://example.com">
+                <!--Search-->
+                <label for ="search">Search:</label>
+                <input type="search" id="search" name="search_query" placeholder="Type to search...">
+                <!--textarea-->
+                <label for="feedback">Your Feedback:</label>
+                <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="Enter your feedback here..." required></textarea>
+              </fieldset>
+              <!--=======Buttons=====-->
+              <div class="Button">
+                <button type="submit">Submit Form </button>
+                <button type="reset"> Reset Form </button>
+              </div>
+        </form>
+    </main>
+</body>
+</html>
